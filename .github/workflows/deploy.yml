@@ -31,10 +31,9 @@ jobs:
         run: npm ci
 
       - name: Build Elements
-  env:
-    VITE_CLERK_PUBLISHABLE_KEY: ${{ secrets.VITE_CLERK_PUBLISHABLE_KEY }}
-  run: npm run build
-    
+        env:
+          VITE_CLERK_PUBLISHABLE_KEY: ${{ secrets.VITE_CLERK_PUBLISHABLE_KEY }}
+        run: npm run build
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
