@@ -1,0 +1,430 @@
+/* ================================
+   ELEMENTS — SEARCH / EXPLORE
+================================ */
+
+.search-page {
+  min-height: 100vh;
+  background: #ffffff;
+  color: #111111;
+  padding-bottom: 80px;
+}
+
+/* ================================
+   HERO
+================================ */
+
+.search-hero {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 90px 24px 55px;
+  text-align: center;
+}
+
+.search-eyebrow {
+  margin: 0 0 18px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #777777;
+}
+
+.search-hero h1 {
+  margin: 0;
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 0.98;
+  letter-spacing: -3px;
+  font-weight: 800;
+}
+
+.search-description {
+  max-width: 650px;
+  margin: 25px auto 35px;
+  color: #777777;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* ================================
+   SEARCH BAR
+================================ */
+
+.search-box {
+  width: min(680px, 100%);
+  height: 58px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 20px;
+
+  border: 1px solid #e5e5e5;
+  border-radius: 30px;
+  background: #ffffff;
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.search-box:focus-within {
+  border-color: #111111;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+.search-icon {
+  font-size: 25px;
+  color: #777777;
+  line-height: 1;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+
+  font-size: 16px;
+  color: #111111;
+}
+
+.search-box input::placeholder {
+  color: #999999;
+}
+
+.clear-search {
+  width: 30px;
+  height: 30px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #eeeeee;
+  color: #333333;
+
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* ================================
+   CATEGORIES
+================================ */
+
+.search-categories {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px 55px;
+
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.search-categories::-webkit-scrollbar {
+  display: none;
+}
+
+.category-button {
+  flex-shrink: 0;
+
+  padding: 12px 22px;
+
+  border: 1px solid #eeeeee;
+  border-radius: 25px;
+
+  background: #ffffff;
+  color: #666666;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.category-button:hover {
+  border-color: #111111;
+  color: #111111;
+}
+
+.category-button.active {
+  background: #111111;
+  color: #ffffff;
+  border-color: #111111;
+}
+
+/* ================================
+   RESULTS
+================================ */
+
+.search-results {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+
+  margin-bottom: 28px;
+}
+
+.section-label {
+  margin: 0 0 8px;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+
+  color: #999999;
+}
+
+.results-header h2 {
+  margin: 0;
+
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.result-count {
+  color: #888888;
+  font-size: 14px;
+}
+
+/* ================================
+   MASONRY-STYLE GRID
+================================ */
+
+.search-grid {
+  columns: 4 240px;
+  column-gap: 18px;
+}
+
+.search-card {
+  break-inside: avoid;
+  margin-bottom: 22px;
+}
+
+.search-image-link {
+  position: relative;
+  display: block;
+  overflow: hidden;
+
+  border-radius: 18px;
+
+  background: #f3f3f3;
+}
+
+.search-image {
+  display: block;
+  width: 100%;
+  height: auto;
+
+  transition: transform 0.4s ease;
+}
+
+.search-image-link:hover .search-image {
+  transform: scale(1.035);
+}
+
+/* ================================
+   IMAGE OVERLAY
+================================ */
+
+.image-overlay {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+
+  padding: 16px;
+
+  opacity: 0;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.35),
+    transparent 35%
+  );
+
+  transition: opacity 0.25s ease;
+}
+
+.search-image-link:hover .image-overlay {
+  opacity: 1;
+}
+
+.save-button {
+  border: none;
+  border-radius: 22px;
+
+  padding: 10px 18px;
+
+  background: #111111;
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+/* ================================
+   CARD INFORMATION
+================================ */
+
+.search-card-info {
+  padding: 12px 4px 0;
+}
+
+.search-card-info h3 {
+  margin: 0;
+
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.search-card-info p {
+  margin: 5px 0 0;
+
+  color: #999999;
+  font-size: 13px;
+}
+
+/* ================================
+   NO RESULTS
+================================ */
+
+.no-results {
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.no-results-icon {
+  width: 55px;
+  height: 55px;
+
+  margin: 0 auto 20px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: #f2f2f2;
+
+  font-size: 25px;
+}
+
+.no-results h3 {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+.no-results p {
+  margin: 0 auto 25px;
+  max-width: 400px;
+
+  color: #888888;
+  line-height: 1.6;
+}
+
+.no-results button {
+  border: none;
+  border-radius: 24px;
+
+  padding: 12px 22px;
+
+  background: #111111;
+  color: #ffffff;
+
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 900px) {
+  .search-grid {
+    columns: 3 200px;
+  }
+
+  .search-hero {
+    padding-top: 70px;
+  }
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 600px) {
+  .search-hero {
+    padding: 55px 18px 40px;
+  }
+
+  .search-hero h1 {
+    font-size: 43px;
+    letter-spacing: -2px;
+  }
+
+  .search-description {
+    font-size: 15px;
+  }
+
+  .search-box {
+    height: 54px;
+  }
+
+  .search-categories {
+    justify-content: flex-start;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-bottom: 40px;
+  }
+
+  .search-results {
+    padding: 0 16px;
+  }
+
+  .results-header {
+    align-items: center;
+  }
+
+  .results-header h2 {
+    font-size: 24px;
+  }
+
+  .result-count {
+    font-size: 12px;
+  }
+
+  .search-grid {
+    columns: 2 140px;
+    column-gap: 12px;
+  }
+
+  .search-card {
+    margin-bottom: 14px;
+  }
+
+  .search-image-link {
+    border-radius: 13px;
+  }
+
+  .search-card-info h3 {
+    font-size: 14px;
+  }
+}

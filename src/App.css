@@ -1,0 +1,252 @@
+@import url('https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --elemens-black: #0b0b0b;
+  --elemens-white: #ffffff;
+
+  --earth: #70452d;
+  --fire: #f4511e;
+  --water: #075985;
+  --sky: #78bfe8;
+
+  --text-primary: #111111;
+  --text-secondary: #707070;
+
+  --surface: #f7f7f5;
+  --border: #e8e8e8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+
+  font-family: "Maven Pro", sans-serif;
+
+  background: var(--elemens-white);
+
+  color: var(--text-primary);
+
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.search-page,
+.profile-page,
+.boards-page,
+.board-details-page,
+.pin-details-page,
+.create-page,
+.auth-page,
+.not-found-page,
+.edit-element-page,
+.board-not-found,
+.pin-not-found {
+  width: calc(100% - 60px);
+  margin-left: 60px;
+}
+
+.search-page,
+.profile-page,
+.boards-page,
+.board-details-page,
+.pin-details-page,
+.create-page,
+.edit-element-page {
+  padding-top: 28px;
+}
+
+.search-hero,
+.search-results,
+.profile-header,
+.profile-tabs,
+.profile-content,
+.boards-header,
+.boards-grid,
+.board-pins-grid,
+.related-section {
+  width: min(100%, 1600px);
+  max-width: 1600px;
+}
+
+.search-hero {
+  padding: 30px 22px 28px;
+  text-align: left;
+}
+
+.search-hero h1 {
+  font-size: clamp(34px, 5vw, 58px);
+  letter-spacing: -2px;
+}
+
+.search-description {
+  margin: 14px 0 22px;
+  font-size: 15px;
+}
+
+.search-box {
+  width: min(700px, 100%);
+  height: 50px;
+  margin: 0;
+  border: 0;
+  background: #f1f1ef;
+  box-shadow: none;
+}
+
+.search-box:focus-within {
+  box-shadow: 0 0 0 2px #111;
+}
+
+.search-categories {
+  max-width: 1600px;
+  justify-content: flex-start;
+  padding: 0 22px 24px;
+}
+
+.search-results {
+  padding: 0 22px;
+}
+
+.search-grid,
+.profile-grid,
+.board-pins-grid {
+  columns: 5 200px;
+  column-gap: 16px;
+}
+
+.search-image-link,
+.profile-pin-image,
+.board-pin-image,
+.related-card img {
+  border-radius: 14px;
+}
+
+.boards-page,
+.board-details-page,
+.profile-page,
+.pin-details-page,
+.create-page,
+.edit-element-page {
+  padding-right: clamp(16px, 4vw, 64px);
+  padding-left: clamp(16px, 4vw, 64px);
+}
+
+.boards-header,
+.boards-grid,
+.profile-header,
+.profile-tabs,
+.profile-content,
+.board-pins-grid,
+.related-section {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.boards-header,
+.profile-header {
+  padding-top: 16px;
+}
+
+.auth-page {
+  min-height: calc(100vh - 64px);
+}
+
+.not-found-page {
+  min-height: calc(100vh - 64px);
+}
+
+@media (max-width: 900px) {
+  .search-page,
+  .profile-page,
+  .boards-page,
+  .board-details-page,
+  .pin-details-page,
+  .create-page,
+  .auth-page,
+  .not-found-page,
+  .edit-element-page,
+  .board-not-found,
+  .pin-not-found {
+    width: calc(100% - 52px);
+    margin-left: 52px;
+  }
+
+  .search-grid,
+  .profile-grid,
+  .board-pins-grid {
+    columns: 3 180px;
+  }
+}
+
+@media (max-width: 600px) {
+  .search-page,
+  .profile-page,
+  .boards-page,
+  .board-details-page,
+  .pin-details-page,
+  .create-page,
+  .auth-page,
+  .not-found-page,
+  .edit-element-page,
+  .board-not-found,
+  .pin-not-found {
+    width: calc(100% - 52px);
+    margin-left: 52px;
+  }
+
+  .search-page,
+  .profile-page,
+  .boards-page,
+  .board-details-page,
+  .pin-details-page,
+  .create-page,
+  .edit-element-page {
+    padding-top: 18px;
+  }
+
+  .search-hero {
+    padding: 18px 12px 22px;
+  }
+
+  .search-categories {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .search-results {
+    padding: 0 12px;
+  }
+
+  .search-grid,
+  .profile-grid,
+  .board-pins-grid {
+    columns: 2 130px;
+    column-gap: 10px;
+  }
+}

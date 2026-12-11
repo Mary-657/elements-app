@@ -1,0 +1,139 @@
+.edit-element-page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+  color: #111;
+}
+
+.edit-element-heading {
+  margin-bottom: 30px;
+}
+
+.edit-element-heading > span {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #777;
+  font-weight: 700;
+}
+
+.edit-element-heading h1 {
+  margin: 10px 0;
+  font-size: clamp(30px, 5vw, 40px);
+}
+
+.edit-element-heading p {
+  color: #777;
+}
+
+.edit-element-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.edit-element-preview {
+  position: relative;
+  margin-bottom: 20px;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #f5f5f5;
+}
+
+.edit-element-preview img {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  object-fit: contain;
+}
+
+.edit-image-button {
+  display: inline-flex;
+  margin: 12px;
+  padding: 10px 16px;
+  border-radius: 22px;
+  background: #111;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.edit-image-button input {
+  display: none;
+}
+
+.edit-element-form > label {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.edit-element-form > input,
+.edit-element-form > textarea,
+.edit-element-form > select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 11px;
+  font: inherit;
+  background: white;
+  color: #111;
+}
+
+.edit-element-form > input:focus,
+.edit-element-form > textarea:focus,
+.edit-element-form > select:focus {
+  outline: 1px solid #111;
+}
+
+.edit-element-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.edit-element-actions a,
+.edit-element-actions button {
+  padding: 12px 19px;
+  border: 1px solid #ddd;
+  border-radius: 24px;
+  text-decoration: none;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.edit-element-actions a {
+  color: #111;
+}
+
+.edit-element-actions button {
+  border-color: #111;
+  background: #111;
+  color: #fff;
+}
+
+.edit-element-error {
+  padding: 12px;
+  border-radius: 10px;
+  background: #f5f5f5;
+  color: #333;
+}
+
+@media (max-width: 520px) {
+  .edit-element-page {
+    padding: 25px 15px 60px;
+  }
+
+  .edit-element-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .edit-element-actions a,
+  .edit-element-actions button {
+    text-align: center;
+  }
+}

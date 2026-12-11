@@ -1,0 +1,36 @@
+.category-bar {
+  display: flex;
+  gap: 12px;
+
+  overflow-x: auto;
+
+  padding: 5px 0 25px;
+
+  scrollbar-width: none;
+}
+
+.category-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.category-bar button {
+  border: none;
+
+  background: #f1f1f1;
+
+  padding: 10px 20px;
+
+  border-radius: 25px;
+
+  white-space: nowrap;
+
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.category-bar button:first-child {
+  background: #111;
+  color: white;
+}

@@ -1,0 +1,379 @@
+.create-page {
+  min-height: calc(100vh - 80px);
+  background: #ffffff;
+  padding: 45px 20px 90px;
+}
+
+.create-container {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.create-heading {
+  margin-bottom: 40px;
+}
+
+.create-eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #777777;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.create-heading h1 {
+  margin: 0;
+  color: #111111;
+  font-size: 38px;
+  line-height: 1.15;
+}
+
+.create-heading p {
+  margin: 10px 0 0;
+  color: #777777;
+  font-size: 16px;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.create-form {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.create-section {
+  padding: 30px;
+  border: 1px solid #eeeeee;
+  border-radius: 22px;
+  background: #ffffff;
+}
+
+.section-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.section-label h2 {
+  margin: 0;
+  color: #111111;
+  font-size: 20px;
+}
+
+.section-label span {
+  color: #888888;
+  font-size: 12px;
+}
+
+/* =========================
+   UPLOAD
+========================= */
+
+.upload-area {
+  width: 100%;
+  min-height: 420px;
+  border: 2px dashed #d8d8d8;
+  border-radius: 18px;
+  background: #fafafa;
+  overflow: hidden;
+  transition: 0.2s ease;
+}
+
+.upload-area.dragging {
+  border-color: #111111;
+  background: #f3f3f3;
+}
+
+.upload-area.has-image {
+  border-style: solid;
+  border-color: #eeeeee;
+  background: #111111;
+}
+
+.upload-content {
+  min-height: 420px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.upload-icon {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: #111111;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.upload-content h3 {
+  margin: 0;
+  color: #111111;
+  font-size: 20px;
+}
+
+.upload-content p {
+  max-width: 400px;
+  margin: 10px 0 20px;
+  color: #777777;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.choose-image {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #111111;
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 24px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.upload-content small {
+  margin-top: 14px;
+  color: #999999;
+  font-size: 12px;
+}
+
+/* =========================
+   IMAGE PREVIEW
+========================= */
+
+.image-preview {
+  position: relative;
+  width: 100%;
+  height: 520px;
+  background: #111111;
+}
+
+.image-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.image-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 45px 20px 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  background: linear-gradient(
+    transparent,
+    rgba(0, 0, 0, 0.75)
+  );
+}
+
+.change-image,
+.remove-image {
+  border: none;
+  border-radius: 22px;
+  padding: 10px 17px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.change-image {
+  background: #ffffff;
+  color: #111111;
+}
+
+.remove-image {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+/* =========================
+   FIELDS
+========================= */
+
+.form-field {
+  position: relative;
+  margin-bottom: 23px;
+}
+
+.form-field:last-child {
+  margin-bottom: 0;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 8px;
+  color: #222222;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-field label span {
+  color: #888888;
+}
+
+.form-field input,
+.form-field textarea,
+.form-field select {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #111111;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.form-field input,
+.form-field select {
+  height: 48px;
+  padding: 0 14px;
+}
+
+.form-field textarea {
+  padding: 14px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus {
+  border-color: #111111;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #aaa;
+}
+
+.character-count {
+  margin-top: 5px;
+  text-align: right;
+  color: #aaa;
+  font-size: 11px;
+}
+
+.field-help {
+  display: block;
+  margin-top: 7px;
+  color: #999999;
+  font-size: 12px;
+}
+
+/* =========================
+   ERROR
+========================= */
+
+.create-error {
+  padding: 13px 16px;
+  border: 1px solid #e1e1e1;
+  border-radius: 12px;
+  background: #f7f7f7;
+  color: #333333;
+  font-size: 14px;
+}
+
+/* =========================
+   ACTIONS
+========================= */
+
+.create-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.cancel-button,
+.publish-button {
+  min-height: 46px;
+  padding: 0 23px;
+  border-radius: 24px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancel-button {
+  border: 1px solid #dddddd;
+  background: #ffffff;
+  color: #222222;
+}
+
+.cancel-button:hover {
+  background: #f5f5f5;
+}
+
+.publish-button {
+  border: none;
+  background: #111111;
+  color: #ffffff;
+}
+
+.publish-button:hover {
+  opacity: 0.85;
+}
+
+.publish-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+  .create-page {
+    padding: 30px 15px 60px;
+  }
+
+  .create-heading h1 {
+    font-size: 30px;
+  }
+
+  .create-section {
+    padding: 20px;
+    border-radius: 17px;
+  }
+
+  .upload-area,
+  .upload-content {
+    min-height: 340px;
+  }
+
+  .image-preview {
+    height: 380px;
+  }
+
+  .create-actions {
+    flex-direction: column-reverse;
+  }
+
+  .cancel-button,
+  .publish-button {
+    width: 100%;
+  }
+}

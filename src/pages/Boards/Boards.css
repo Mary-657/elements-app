@@ -1,0 +1,634 @@
+/* =========================================
+   BOARDS PAGE
+========================================= */
+
+.boards-page {
+  min-height: 100vh;
+  padding: 90px 5% 80px;
+
+  background: #ffffff;
+  color: #111111;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.boards-header {
+  max-width: 1400px;
+  margin: 0 auto 55px;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.boards-eyebrow {
+  margin: 0 0 14px;
+
+  color: #999999;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  letter-spacing: 2.5px;
+}
+
+.boards-header h1 {
+  margin: 0;
+
+  font-size: clamp(42px, 6vw, 70px);
+  line-height: 1;
+
+  letter-spacing: -3px;
+}
+
+.boards-subtitle {
+  margin: 18px 0 0;
+
+  color: #777777;
+
+  font-size: 16px;
+}
+
+
+/* =========================================
+   CREATE BUTTON
+========================================= */
+
+.create-board-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  padding: 13px 20px;
+
+  border: none;
+  border-radius: 999px;
+
+  background: #111111;
+  color: #ffffff;
+
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.create-board-button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.create-board-button span {
+  font-size: 20px;
+  line-height: 1;
+}
+
+
+/* =========================================
+   BOARDS GRID
+========================================= */
+
+.boards-grid {
+  max-width: 1400px;
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 35px 22px;
+}
+
+
+/* =========================================
+   BOARD CARD
+========================================= */
+
+.board-card {
+  display: block;
+
+  color: #111111;
+  text-decoration: none;
+
+  transition:
+    transform 0.25s ease;
+}
+
+.board-card:hover {
+  transform: translateY(-5px);
+}
+
+
+/* =========================================
+   BOARD PREVIEW
+========================================= */
+
+.board-preview {
+  width: 100%;
+  aspect-ratio: 1.25 / 1;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  background: #eeeeee;
+}
+
+.board-preview-grid {
+  width: 100%;
+  height: 100%;
+
+  display: grid;
+
+  gap: 3px;
+}
+
+.board-preview-grid img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  display: block;
+}
+
+
+/* 1 IMAGE */
+
+.board-preview-1 {
+  grid-template-columns: 1fr;
+}
+
+
+/* 2 IMAGES */
+
+.board-preview-2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+
+/* 3 IMAGES */
+
+.board-preview-3 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.board-preview-3 img:first-child {
+  grid-row: span 2;
+}
+
+
+/* 4 IMAGES */
+
+.board-preview-4 {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+
+/* EMPTY BOARD */
+
+.empty-board-preview {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f3f3f3;
+}
+
+.empty-board-preview span {
+  width: 55px;
+  height: 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #111111;
+  color: #ffffff;
+
+  font-size: 28px;
+}
+
+
+/* =========================================
+   BOARD INFO
+========================================= */
+
+.board-card-info {
+  padding: 14px 3px 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.board-card-info h2 {
+  margin: 0;
+
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.board-card-info p {
+  margin: 5px 0 0;
+
+  color: #999999;
+
+  font-size: 12px;
+}
+
+.board-arrow {
+  display: flex;
+
+  width: 34px;
+  height: 34px;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #f3f3f3;
+
+  font-size: 17px;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.board-card:hover .board-arrow {
+  background: #111111;
+  color: #ffffff;
+
+  transform: translateX(3px);
+}
+
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.boards-empty {
+  max-width: 600px;
+
+  margin: 70px auto;
+  padding: 70px 25px;
+
+  border: 1px dashed #dddddd;
+  border-radius: 24px;
+
+  text-align: center;
+}
+
+.boards-empty-icon {
+  width: 60px;
+  height: 60px;
+
+  margin: 0 auto 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #111111;
+  color: #ffffff;
+
+  font-size: 30px;
+}
+
+.boards-empty h2 {
+  margin: 0 0 10px;
+
+  font-size: 26px;
+}
+
+.boards-empty p {
+  margin: 0 0 25px;
+
+  color: #777777;
+}
+
+.boards-empty button {
+  padding: 13px 22px;
+
+  border: none;
+  border-radius: 999px;
+
+  background: #111111;
+  color: #ffffff;
+
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+
+/* =========================================
+   CREATE BOARD MODAL
+========================================= */
+
+.create-board-overlay {
+  position: fixed;
+  inset: 0;
+
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  background: rgba(0, 0, 0, 0.55);
+
+  backdrop-filter: blur(8px);
+}
+
+.create-board-modal {
+  position: relative;
+
+  width: min(500px, 100%);
+
+  padding: 35px;
+
+  border-radius: 24px;
+
+  background: #ffffff;
+  color: #111111;
+
+  box-shadow:
+    0 25px 80px
+    rgba(0, 0, 0, 0.25);
+}
+
+
+/* CLOSE */
+
+.create-board-close {
+  position: absolute;
+
+  top: 17px;
+  right: 18px;
+
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #f2f2f2;
+  color: #111111;
+
+  cursor: pointer;
+
+  font-size: 25px;
+  line-height: 1;
+}
+
+
+/* MODAL TEXT */
+
+.create-board-eyebrow {
+  margin: 0 0 10px;
+
+  color: #999999;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 2px;
+}
+
+.create-board-modal h2 {
+  margin: 0;
+
+  font-size: 32px;
+
+  letter-spacing: -1.5px;
+}
+
+.create-board-subtitle {
+  margin: 10px 0 28px;
+
+  color: #777777;
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+/* FORM */
+
+.create-board-modal form {
+  display: flex;
+  flex-direction: column;
+
+  gap: 9px;
+}
+
+.create-board-modal label {
+  margin-top: 8px;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.create-board-modal input,
+.create-board-modal textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 14px 15px;
+
+  border: 1px solid #dddddd;
+  border-radius: 13px;
+
+  background: #fafafa;
+  color: #111111;
+
+  outline: none;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  resize: vertical;
+
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+.create-board-modal input:focus,
+.create-board-modal textarea:focus {
+  border-color: #111111;
+
+  background: #ffffff;
+}
+
+
+/* SUBMIT */
+
+.create-board-submit {
+  margin-top: 15px;
+
+  padding: 14px 20px;
+
+  border: none;
+  border-radius: 999px;
+
+  background: #111111;
+  color: #ffffff;
+
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.create-board-submit:hover {
+  transform: translateY(-2px);
+
+  opacity: 0.9;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+  .boards-grid {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 750px) {
+  .boards-page {
+    padding: 75px 18px 60px;
+  }
+
+  .boards-header {
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    margin-bottom: 40px;
+  }
+
+  .boards-header h1 {
+    font-size: 48px;
+
+    letter-spacing: -2px;
+  }
+
+  .boards-subtitle {
+    font-size: 14px;
+  }
+
+  .create-board-button {
+    width: 100%;
+  }
+
+  .boards-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 25px 13px;
+  }
+
+  .board-preview {
+    border-radius: 14px;
+  }
+
+  .board-card-info {
+    padding-top: 10px;
+  }
+
+  .board-card-info h2 {
+    font-size: 14px;
+  }
+
+  .board-card-info p {
+    font-size: 11px;
+  }
+
+  .board-arrow {
+    width: 29px;
+    height: 29px;
+
+    font-size: 14px;
+  }
+}
+
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-width: 430px) {
+  .boards-page {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .boards-header h1 {
+    font-size: 40px;
+  }
+
+  .boards-grid {
+    gap: 20px 10px;
+  }
+
+  .board-preview {
+    border-radius: 12px;
+  }
+
+  .create-board-modal {
+    padding: 28px 20px;
+
+    border-radius: 20px;
+  }
+
+  .create-board-modal h2 {
+    font-size: 27px;
+  }
+}
