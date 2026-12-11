@@ -11,13 +11,15 @@ if (!PUBLISHABLE_KEY) {
   throw new Error("Missing Clerk publishable key.");
 }
 
+const appUrl = `${window.location.origin}${import.meta.env.BASE_URL}`;
+
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <ClerkProvider
       publishableKey={PUBLISHABLE_KEY}
-      signInForceRedirectUrl="/elements-app/"
-      signUpForceRedirectUrl="/elements-app/"
-      afterSignOutUrl="/elements-app/"
+      signInForceRedirectUrl={appUrl}
+      signUpForceRedirectUrl={appUrl}
+      afterSignOutUrl={appUrl}
     >
       <App />
     </ClerkProvider>

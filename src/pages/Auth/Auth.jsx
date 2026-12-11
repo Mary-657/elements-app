@@ -87,9 +87,12 @@ const clerkAppearance = {
 
 function Auth() {
   const location = useLocation();
-  const isSignUp = location.pathname === "/signup";
+  const isSignUp = location.pathname.replace(/\/$/, "") === "/signup";
+  const appUrl = `${window.location.origin}${import.meta.env.BASE_URL}`;
   const destination =
-    typeof location.state?.from === "string" ? location.state.from : "/";
+    typeof location.state?.from === "string"
+      ? `${appUrl}${location.state.from.replace(/^\//, "")}`
+      : appUrl;
 
   return (
     <main className="auth-page">
@@ -135,14 +138,14 @@ function Auth() {
               {isSignUp ? (
                 <SignUp
                   routing="hash"
-                  signInUrl="/login"
+                  signInUrl={`${import.meta.env.BASE_URL}login/`}
                   forceRedirectUrl={destination}
                   appearance={clerkAppearance}
                 />
               ) : (
                 <SignIn
                   routing="hash"
-                  signUpUrl="/signup"
+                  signUpUrl={`${import.meta.env.BASE_URL}signup/`}
                   forceRedirectUrl={destination}
                   appearance={clerkAppearance}
                 />

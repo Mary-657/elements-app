@@ -16,6 +16,8 @@ import EditElement from "./pages/EditElement/EditElement";
 
 import "./App.css";
 
+const basename = import.meta.env.BASE_URL.replace(/\/$/, "") || "/";
+
 function AppLayout() {
   return (
     <>
@@ -27,7 +29,7 @@ function AppLayout() {
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={basename}>
       <Routes>
         <Route path="/login" element={<Auth />} />
         <Route path="/signup" element={<Auth />} />

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecting...</title>
+  </head>
+  <body>
+    <script>
+      const base = "/elements-app/";
+      const route = window.location.pathname.slice(base.length);
+      const redirect = `${route}${window.location.search}`;
+
+      window.location.replace(
+        `${base}?__ghpages=${encodeURIComponent(redirect)}${window.location.hash}`
+      );
+    </script>
+  </body>
+</html>

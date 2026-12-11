@@ -8,6 +8,17 @@
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      const redirect = new URLSearchParams(window.location.search).get("__ghpages");
+      if (redirect) {
+        const base = "/elements-app/";
+        window.history.replaceState(
+          null,
+          "",
+          `${base}${redirect}${window.location.hash}`
+        );
+      }
+    </script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
