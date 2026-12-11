@@ -1,27 +1,8 @@
+
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-
-  server: {
-    host: "0.0.0.0",
-    port: 5173,
-    strictPort: true,
-
-    allowedHosts: [
-      ".ngrok-free.app",
-      ".ngrok.app",
-    ],
-
-    proxy: {
-      "/api": {
-        target: "http://localhost:5000",
-        changeOrigin: true,
-        headers: {
-          origin: "http://localhost:5173",
-        },
-      },
-    },
-  },
+  base: "/elements-app/",
 });
